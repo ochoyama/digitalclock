@@ -1,0 +1,13 @@
+ body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #302b2b;
+      color: #fcf6f6;
+      font-family: 'Times New Roman', Times, serif;
+      font-weight: bolder;
+    }
+    .clock {
+      font-size: 5rem;
+    }
